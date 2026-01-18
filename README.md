@@ -34,4 +34,42 @@ A modern, secure, and scalable URL shortener application that allows users to cr
 ---
 
 ## 📂 Project Structure
+UrlShortener/
+├── src/ # Frontend source code
+├── supabase/ # Backend configuration
+├── public/ # Static assets
+├── index.html # App entry HTML
+├── vite.config.ts # Vite configuration
+├── tailwind.config.js
+├── package.json
+└── README.md
+
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/bmw-hub/UrlShortener.git
+cd UrlShortener
+
+2️⃣ Install dependencies
+npm install
+
+3️⃣ Start development server
+npm run dev
+
+
+The application will be available at:
+
+http://localhost:5173
+
+🔐 Environment Variables
+
+Create a .env file in the root directory and add:
+
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+
 
